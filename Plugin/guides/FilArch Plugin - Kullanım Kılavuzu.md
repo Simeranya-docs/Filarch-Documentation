@@ -3,21 +3,21 @@
 ---
 
 ## 📑 İçindekiler
-1. [Desteklenen Programlar](#desteklenen-programlar)
-2. [Genel Tanım](#genel-tanım)
-3. [Kurulum](#kurulum)
-4. [Giriş (Login)](#giriş-login)
-5. [Ana Ekran Tanıtımı](#ana-ekran-tanıtımı)
-6. [Dosya İşlemleri](#dosya-işlemleri)
-7. [Versiyon Yönetimi](#versiyon-yönetimi)
-8. [Yorum Yönetimi](#yorum-yönetimi)
-9. [Filtreleme](#filtreleme)
-10. [Etiket Yönetimi](#etiket-yönetimi)
-11. [Kaldırma](#kaldırma)
-12. [Sorun Giderme](#sorun-giderme)
-13. [Hızlı Kısayollar](#hızlı-kısayollar)
-14. [Destek ve Geri Bildirim](#destek-ve-geri-bildirim)
-15. [Sürüm Bilgisi](#sürüm-bilgisi)
+1. Desteklenen Programlar
+2. Genel Tanım
+3. Kurulum
+4. Giriş (Login)
+5. Ana Ekran Tanıtımı
+6. Dosya İşlemleri
+7. Versiyon Yönetimi
+8. Yorum Yönetimi
+9. Filtreleme
+10. Etiket Yönetimi
+11. Kaldırma
+12. Sorun Giderme
+13. Hızlı Kısayollar
+14. Destek ve Geri Bildirim
+15. Sürüm Bilgisi
 
 ---
 

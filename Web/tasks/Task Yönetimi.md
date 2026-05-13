@@ -6,19 +6,19 @@ Filarch'ın Görev Modülü, projeye özgü görevleri oluşturmanıza, organize
 
 ## İçindekiler
 
-1. [Görev Listesi ve Navigasyon](#görev-listesi-ve-navigasyon)
-   - [Klasör Ağacıyla Navigasyon](#klasör-ağacıyla-navigasyon)
-   - [Liste Görünümü](#liste-görünümü)
-   - [Gantt Görünümü](#gantt-görünümü)
-   - [Filtre Paneli](#filtre-paneli)
-2. [Görev Detay (Drawer)](#görev-detay-drawer)
-   - [Onay Zinciri (COA)](#onay-zinciri-coa)
-   - [Görev Bağımlılıkları](#görev-bağımlılıkları)
-   - [Rol Bazlı Efor Tahmini](#rol-bazlı-efor-tahmini)
-   - [Yorumlar ve Tartışma](#yorumlar-ve-tartışma)
-3. [Raporlama](#raporlama)
-   - [Rapor Şablonları](#rapor-şablonları)
-   - [Rapor Oluşturma ve Dışa Aktarma](#rapor-oluşturma-ve-dışa-aktarma)
+1. Görev Listesi ve Navigasyon
+   - Klasör Ağacıyla Navigasyon
+   - Liste Görünümü
+   - Gantt Görünümü
+   - Filtre Paneli
+2. Görev Detay (Drawer)
+   - Onay Zinciri (COA)
+   - Görev Bağımlılıkları
+   - Rol Bazlı Efor Tahmini
+   - Yorumlar ve Tartışma
+3. Raporlama
+   - Rapor Şablonları
+   - Rapor Oluşturma ve Dışa Aktarma
 
 ---
 

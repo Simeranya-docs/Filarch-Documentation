@@ -1,34 +1,32 @@
 # Web
 
-- [Tech-Docs](Tech-Docs/)
-- [Otomasyon Tech](Otomasyon Tech/)
-- [Task Ayarları](Task Ayarları.md)
-- [İlk Yapılacaklar](İlk Yapılacaklar.md)
-- [Kontrol Paneli](Kontrol Paneli.md)
-- [Giriş Yapma/Kayıt Olma](Giriş Yapma_Kayıt Olma.md)
-- [Dosya Yöneticisi](Dosya Yöneticisi.md)
-- [Hoşgeldin](Hoşgeldin.md)
-- [Kullanıcılar](Kullanıcılar.md)
-- [Roller](Roller.md)
-- [Dosya Kurtarma](Dosya Kurtarma.md)
-- [Mail Şablonları](Mail Şablonları.md)
-- [Klasör](Klasör.md)
-- [Aktivite Günlüğü](Aktivite Günlüğü.md)
-- [Projeler](Projeler.md)
-- [Davetler](Davetler.md)
-- [Gelişmiş Arama](Gelişmiş Arama.md)
-- [Çalışma Alanları](Çalışma Alanları.md)
-- [Dosya](Dosya.md)
-- [Etiketler](Etiketler.md)
-- [Şablonlar](Şablonlar.md)
-- [Depolama](Depolama.md)
-- [Vekalet](Vekalet.md)
-- [Toplantı](Toplantı.md)
-- [Ödeme](Ödeme.md)
-- [Lisans](Lisans.md)
-- [SimAl](SimAl.md)
-- [Profil](Profil.md)
-- [Kurulum](Kurulum.md)
-- [Webhooks](Webhooks.md)
-- [Dosya Eskalasyonu](Dosya Eskalasyonu.md)
-- [Task Yönetimi](Task Yönetimi.md)
+- Task Ayarları
+- İlk Yapılacaklar
+- Kontrol Paneli
+- Giriş Yapma/Kayıt Olma
+- Dosya Yöneticisi
+- Hoşgeldin
+- Kullanıcılar
+- Roller
+- Dosya Kurtarma
+- Mail Şablonları
+- Klasör
+- Aktivite Günlüğü
+- Projeler
+- Davetler
+- Gelişmiş Arama
+- Çalışma Alanları
+- Dosya
+- Etiketler
+- Şablonlar
+- Depolama
+- Vekalet
+- Toplantı
+- Ödeme
+- Lisans
+- SimAl
+- Profil
+- Kurulum
+- Webhooks
+- Dosya Eskalasyonu
+- Task Yönetimi

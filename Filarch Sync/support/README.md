@@ -1,19 +1,19 @@
 # Filarch Sync
 
-- [Desteklenen İşletim Sistemleri](Desteklenen İşletim Sistemleri.md)
-- [Genel Tanım](Genel Tanım.md)
-- [Kurulum](Kurulum.md)
-- [Giriş-Login](Giriş-Login.md)
-- [Ana Ekran](Ana Ekran.md)
-- [Ayarlar](Ayarlar.md)
-- [Proje-Lokal Klasör Eşleştirme](Proje-Lokal Klasör Eşleştirme.md)
-- [Dosya Versiyonları](Dosya Versiyonları.md)
-- [Dosya Versiyon Yorumları](Dosya Versiyon Yorumları.md)
-- [Çakışma Yönetimi](Çakışma Yönetimi.md)
-- [Güncelleme](Güncelleme.md)
-- [Kaldırma-Uninstall](Kaldırma-Uninstall.md)
-- [Sorun Giderme](Sorun Giderme.md)
-- [Hızlı Kısayollar](Hızlı Kısayollar.md)
-- [Destek ve Geri Bildirim](Destek ve Geri Bildirim.md)
-- [Sürüm Bilgisi](Sürüm Bilgisi.md)
-- [Tech-Docs](Tech-Docs/)
+- Desteklenen İşletim Sistemleri
+- Genel Tanım
+- Kurulum
+- Giriş-Login
+- Ana Ekran
+- Ayarlar
+- Proje-Lokal Klasör Eşleştirme
+- Dosya Versiyonları
+- Dosya Versiyon Yorumları
+- Çakışma Yönetimi
+- Güncelleme
+- Kaldırma-Uninstall
+- Sorun Giderme
+- Hızlı Kısayollar
+- Destek ve Geri Bildirim
+- Sürüm Bilgisi
+- Tech-Docs
